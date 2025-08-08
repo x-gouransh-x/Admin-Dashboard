@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard with Theme Toggle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard">
+        <header class="header">
+            <h1>Dashboard</h1>
+            <button id="theme-toggle">Toggle Theme</button>
+        </header>
+        
+        <aside class="sidebar">
+            <nav>
+                <ul>
+                    <li><a href="#dashboard">Dashboard</a></li>
+                    <li><a href="#analytics">Analytics</a></li>
+                    <li><a href="#reports">Reports</a></li>
+                    <li><a href="#settings">Settings</a></li>
+                    <li><a href="#profile">Profile</a></li>
+                </ul>
+            </nav>
+        </aside>
+        
+        <main class="main">
+            <h2>Welcome to your Dashboard</h2>
+            <p>This is a responsive dashboard with dark/light theme toggle functionality.</p>
+            <p>Click the "Toggle Theme" button in the header to switch between light and dark modes.</p>
+            
+            <div style="margin-top: 2rem;">
+                <h3>Features:</h3>
+                <ul>
+                    <li>Responsive grid layout</li>
+                    <li>Dark/Light theme toggle</li>
+                    <li>Theme persistence using localStorage</li>
+                    <li>CSS custom properties for theming</li>
+                    <li>Mobile-friendly design</li>
+                </ul>
+            </div>
+        </main>
+        
+        <footer class="footer">
+            <p>&copy; 2024 Dashboard. All rights reserved.</p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
